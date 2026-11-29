@@ -1,0 +1,34 @@
+{
+ "cell": 256,
+ "pivot": [
+  128,
+  240
+ ],
+ "facing": "right",
+ "anims": {
+  "male": {
+   "idle": 5,
+   "run": 11,
+   "jump": 5,
+   "fall": 4,
+   "shoot": 4,
+   "dshoot": 5,
+   "hit": 4,
+   "win": 4,
+   "dead": 3,
+   "special": 4
+  },
+  "female": {
+   "idle": 5,
+   "run": 11,
+   "jump": 4,
+   "fall": 5,
+   "shoot": 4,
+   "dshoot": 5,
+   "hit": 4,
+   "win": 6,
+   "dead": 4,
+   "special": 7
+  }
+ }
+}
